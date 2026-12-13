@@ -1,0 +1,56 @@
+<mxfile host="app.diagrams.net" agent="ChatGPT">
+  <diagram id="devops-workflow" name="DevOps Workflow">
+    <mxGraphModel dx="1078" dy="941" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=22;fontStyle=1;fontColor=#183153;" value="DEVOPS WORKFLOW – ONLINE FOOD ORDERING SYSTEM" vertex="1">
+          <mxGeometry height="45" width="990" x="90" y="55" as="geometry" />
+        </mxCell>
+        <mxCell id="s1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F1FB;strokeColor=#4A78A8;strokeWidth=2;fontColor=#183153;fontSize=16;fontStyle=1;spacing=12;" value="1. SOURCE CODE&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;Developer writes application code&lt;/font&gt;" vertex="1">
+          <mxGeometry height="105" width="205" x="55" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="s2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1EAFE;strokeColor=#8064A2;strokeWidth=2;fontColor=#39265B;fontSize=16;fontStyle=1;spacing=12;" value="2. GIT / GITHUB&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;Store and manage source code&lt;/font&gt;" vertex="1">
+          <mxGeometry height="105" width="205" x="335" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="s3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F6EF;strokeColor=#4B9670;strokeWidth=2;fontColor=#20583D;fontSize=15;fontStyle=1;spacing=12;" value="3. CONTINUOUS INTEGRATION&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;Integrate code changes&lt;/font&gt;" vertex="1">
+          <mxGeometry height="105" width="205" x="615" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="s4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF4DF;strokeColor=#C69A45;strokeWidth=2;fontColor=#76551A;fontSize=16;fontStyle=1;spacing=12;" value="4. BUILD &amp; TEST&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;Build the application and run tests&lt;/font&gt;" vertex="1">
+          <mxGeometry height="105" width="205" x="895" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="s5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F1FB;strokeColor=#4A78A8;strokeWidth=2;fontColor=#183153;fontSize=16;fontStyle=1;spacing=12;" value="5. PACKAGE&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;Prepare a deployable package&lt;/font&gt;" vertex="1">
+          <mxGeometry height="105" width="205" x="895" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="s6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1EAFE;strokeColor=#8064A2;strokeWidth=2;fontColor=#39265B;fontSize=14;fontStyle=1;spacing=12;" value="6. CONTINUOUS DELIVERY / RELEASE&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;Release and deploy the application&lt;/font&gt;" vertex="1">
+          <mxGeometry height="105" width="205" x="615" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="s7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E8F6EF;strokeColor=#4B9670;strokeWidth=2;fontColor=#20583D;fontSize=16;fontStyle=1;spacing=12;" value="7. PRODUCTION&lt;br&gt;&lt;font style=&quot;font-size:12px&quot;&gt;Application is available to users&lt;/font&gt;" vertex="1">
+          <mxGeometry height="105" width="205" x="335" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" edge="1" parent="1" source="s1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#526477;" target="s2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" edge="1" parent="1" source="s2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#526477;" target="s3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" edge="1" parent="1" source="s3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#526477;" target="s4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" edge="1" parent="1" source="s4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#526477;" target="s5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="997" y="420" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" edge="1" parent="1" source="s5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#526477;" target="s6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" edge="1" parent="1" source="s6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#526477;" target="s7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
