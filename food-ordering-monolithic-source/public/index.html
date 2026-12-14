@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuickBite | Online Food Ordering</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar"><div class="brand">🍽️ QuickBite</div><nav>
+    <button class="nav-btn" data-view="restaurants">Restaurants</button>
+    <button class="nav-btn" data-view="cart">Cart <span id="cart-count">0</span></button>
+    <button class="nav-btn" data-view="orders">My Orders</button>
+  </nav><div id="account-area"></div></header>
+  <main>
+    <section class="hero"><p class="eyebrow">GOOD FOOD, MADE SIMPLE</p><h1>Your next meal is<br><span>just a click away.</span></h1><p>Browse menus, order your favourites and follow your delivery.</p></section>
+    <section id="auth-panel" class="panel auth-panel">
+      <div><h2>Welcome!</h2><p>Log in or create an account to place an order.</p></div>
+      <div class="auth-grid">
+        <form id="login-form"><h3>Login</h3><input name="email" type="email" placeholder="Email" required><input name="password" type="password" placeholder="Password" required><button class="primary">Login</button></form>
+        <form id="register-form"><h3>Create account</h3><input name="name" placeholder="Full name" required><input name="email" type="email" placeholder="Email" required><input name="password" type="password" minlength="6" placeholder="Password (6+ characters)" required><button class="primary">Register</button></form>
+      </div>
+    </section>
+    <div id="message" role="status"></div>
+    <section id="content"><h2>Restaurants near you</h2><div id="restaurant-list" class="restaurant-grid"></div></section>
+  </main>
+  <footer>QuickBite · Student monolithic architecture project · Demo checkout only</footer>
+  <script src="app.js"></script>
+</body></html>
